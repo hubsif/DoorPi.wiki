@@ -4,5 +4,6 @@
 Datei löschen und DoorPi neustarten
 ***
 #### Wie starte ich DoorPi als Anwendung?
-DoorPi kann mit folgenden Befehl in der Konsole als Anwendung gestartet werden: `sudo /home/pi/DoorPi/doorpi/main.py --configfile /home/pi/DoorPi/conf/doorpi.cfg`
+DoorPi kann mit folgenden Befehl in der Konsole als Anwendung gestartet werden: 
+`sudo /home/pi/DoorPi/doorpi/main.py --configfile /home/pi/DoorPi/conf/doorpi.cfg`
 Hierbei erfolgt die Log-Ausgabe direkt am Bildschirm und es wird kein Log-Datei geschrieben.
