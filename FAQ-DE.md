@@ -19,3 +19,7 @@ Syntax für Aktion statusfile ist:
 Action = statusfile
 [Dateiname] = /home/pi/doorpi/startup.log
 [Nachricht] = last status: %Y-%m-%d %H-%M-%S
+***
+#### Exception NameError: list index out of range
+Die Pins wurden falsch definiert.
+Bei PiFace lautet diese 0,1,2 und bei GPIO könnt ihr diese [HIER](http://www.element14.com/community/servlet/JiveServlet/previewBody/68203-102-6-294412/GPIO.png) nachlesen. Beachtet dass bei GPIO die Pin Nummer angegeben wird und nicht der GPIO Port!
