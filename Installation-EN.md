@@ -1,7 +1,3 @@
-# Installation
-
-
-***
 ## Parts
 1. Raspberry Pi Model B
 2. Soundcard like this: USB 2.0 Headset-Adapter (http://www.conrad.de/ce/de/product/872300)
