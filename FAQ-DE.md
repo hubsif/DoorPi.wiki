@@ -13,6 +13,7 @@ Per config file kann nun ein Statusfile konfiguriert werden z.B. würde:
 
 [EVENT_OnTimeSecond]
 10 = statusfile:/home/pi/doorpi/startup.log,last status: %Y-%m-%d %H-%M-%S
+
 jede Sekunde ein statusfile schreiben, dass den Zeitpunkt der letzten Aktualisierung enthält.
 Syntax für Aktion statusfile ist:
 Action = statusfile
