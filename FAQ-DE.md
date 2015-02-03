@@ -10,6 +10,7 @@ Hierbei erfolgt die Log-Ausgabe direkt am Bildschirm und es wird kein Log-Datei 
 ***
 #### Gibt es ein watchdog Statusfile?
 Per config file kann nun ein Statusfile konfiguriert werden z.B. würde:
+
 [EVENT_OnTimeSecond]
 10 = statusfile:/home/pi/doorpi/startup.log,last status: %Y-%m-%d %H-%M-%S
 jede Sekunde ein statusfile schreiben, dass den Zeitpunkt der letzten Aktualisierung enthält.
