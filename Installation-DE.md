@@ -4,6 +4,8 @@
 3. SD-Karte 16GB Class 10 (Der Speicherbedarf richtet sich nach dem was ihr installiert. Soll nur DoorPi laufen oder auch noch andere Dinge? Mindestens sollten es jedoch 4GB sein. Class 10 beschreibt die Lese- und Schreibgeschwindigkeit, welche möglichst hoch sein sollte; http://www.conrad.de/ce/de/product/284241)
 4. PiFace oder Relais für GPIO
 
+***
+
 ## Installation der Software
 ### Installation des Betriebssystems Raspbian
 1. Ladet euch die aktuelles Version von der Seite: [raspberrypi.org](http://downloads.raspberrypi.org/raspbian_latest)
