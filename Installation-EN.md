@@ -7,7 +7,7 @@
 ***
 
 ## Install Software
-### Installation of the OS Raspdebian
+### Installation of the OS Raspbian
 1. Load the newest Version von Raspbian from: [raspberrypi.org](http://downloads.raspberrypi.org/raspbian_latest)
 2. Follow the installation instructions from: [raspberrypi.org image installation](http://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 3. Put the card in to your Raspberry Pi and run it on
