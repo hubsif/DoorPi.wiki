@@ -3,7 +3,7 @@
 Dieses Wiki befindet sich im Moment im Aufbau und wird Zeit für Zeit erweitert.
 Folgende Informationen sind zur Zeit zu finden:
 * [Installation](https://github.com/motom001/DoorPi/wiki/Installation-DE)
-* [Konfigurationsdatei](https://github.com/motom001/DoorPi/wiki/Konfigurationsdatei)
+* [Konfigurationsdatei](https://github.com/motom001/DoorPi/wiki/%5BDE%5D-Konfigurationsdatei)
 * [FAQ](https://github.com/motom001/DoorPi/wiki/FAQ-DE)
 
 ***
