@@ -1,6 +1,6 @@
 ## Benötigte Bauteile:
 1. Raspberry Pi
-2. Soundkarte wie diese: USB 2.0 Headtset-Adapter (http://www.conrad.de/ce/de/product/872300)
+2. Soundkarte wie dieser USB 2.0 Headtset-Adapter (http://www.conrad.de/ce/de/product/872300) wenn Ihr kein vorverstärktes Mikrofon habt. Ansonsten wird ein Line-In Eingang benötigt und somit eine Soundkarte wie diese hier USB-SoundBox 7.1 Schwarz (http://www.conrad.de/ce/de/product/872990)
 3. SD-Karte 16GB Class 10 (Der Speicherbedarf richtet sich nach dem was ihr installiert. Soll nur DoorPi laufen oder auch noch andere Dinge? Mindestens sollten es jedoch 4GB sein. Class 10 beschreibt die Lese- und Schreibgeschwindigkeit, welche möglichst hoch sein sollte; http://www.conrad.de/ce/de/product/284241)
 4. PiFace oder Relais für GPIO
 
