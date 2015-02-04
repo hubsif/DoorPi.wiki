@@ -17,5 +17,6 @@
 1. Copy the [DoorPI.sh](http://raspberrypi.roxxs.org/EPSPi/packs/DoorPI.sh) to /home/pi/..
 2. Make the file executable with `sudo chmod +x /home/pi/DoorPI.sh`
 3. Now start the installation with `sudo ./DoorPI.sh`
-4. Wait until the installation is finished. This may take a while.
-5. Now you can edit your configuration with `sudo nano /home/DoorPI/conf/doorpi.cfg`
+4. Follow the on-screen instructions.
+5. Wait until the installation is finished. This may take a while.
+6. Now you can edit your configuration with `sudo nano /home/DoorPI/conf/doorpi.cfg`
