@@ -14,7 +14,7 @@
 4. Nun ist euer Pi soweit betriebsbereit. Zusätzliche Konfigurationsmöglichkeiten mittels raspi-config könnte ihr [HIER](http://raspberrycenter.de/handbuch/grundinstallation-raspi-config) nachlesen. (Falls ihr eine SD-Karte mit mehr als 4GB habt sollte ihr das Dateisystem vergrößern)
 
 ### Installation von DoorPi
-1. Kopiert euch am besten die [DoorPI.sh](http://raspberrypi.roxxs.org/EPSPi/packs/DoorPI.sh) in euer Home-Verzeichnis unter /home/pi/..
+1. Kopiert euch das Installationskript mittels `wget http://raspberrypi.roxxs.org/EPSPi/packs/DoorPI.sh`
 2. Die Datei ausführbar machen mit `sudo chmod +x /home/pi/DoorPI.sh`
 3. Jetzt führt ihr sie mittels `sudo ./DoorPI.sh` aus.
 4. Folgt den angezeigten Anweisungen. (Installiert die Abhängigkeiten, Tmpfs und DoorPi, optional PiFace)
