@@ -14,9 +14,9 @@
 4. Your Pi should now work. For further configuration options look at [raspberrypi.org configuration Raspbian](http://www.raspberrypi.org/documentation/configuration/raspi-config.md) (If your SD card has more than 4GB you should expand your file system
 
 ### Installation of DoorPi
-1. Copy the [DoorPI.sh](http://raspberrypi.roxxs.org/EPSPi/packs/DoorPI.sh) to /home/pi/..
+1. Copy the script with `wget http://raspberrypi.roxxs.org/EPSPi/packs/DoorPI.sh`
 2. Make the file executable with `sudo chmod +x /home/pi/DoorPI.sh`
 3. Now start the installation with `sudo ./DoorPI.sh`
-4. Follow the on-screen instructions. (Install the "Abhängigkeiten", "Tmpfs" and "DoorPi", optional "PiFace")
+4. Follow the on-screen instructions. (Install the "Abhängigkeiten" and "DoorPi", optional "PiFace")
 5. Wait until the installation is finished. This may take a while.
 6. Now you can edit your configuration with `sudo nano /home/DoorPI/conf/doorpi.cfg`
