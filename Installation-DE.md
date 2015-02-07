@@ -20,3 +20,29 @@
 4. Folgt den angezeigten Anweisungen. (Installiert die Abhängigkeiten und DoorPi, optional PiFace)
 5. Wartet ab bis die Installation beendet ist. Dies kann einige Zeit in Anspruch nehmen.
 6. Nun könnt ihr die Konfigurationsdatei mittels `sudo nano /home/DoorPI/conf/doorpi.cfg` bearbeiten.
+
+Kurzform um den Installer runter zu laden und mit sudo-Rechten zu starten:
+
+```
+sudo apt-get install -y wget && 
+wget http://raspberrypi.roxxs.org/EPSPi/packs/DoorPI.sh && 
+sudo chmod +x DoorPI.sh && 
+sudo ./DoorPI.sh
+```
+
+![DoorPI.sh Installer](http://www.meissner.me/DoorPi/Installer/Installer_DoorPi.sh.PNG)
+
+Navigations-Baum:
+* [O]S Menue
+ * [O]s upgrade
+ * [F]irmware upgrade
+ * [R]eboot
+ * [] zurueck zum Hauptmenue
+* [A]bhaengigkeiten installieren
+ * [A]bhaengigkeiten installieren
+ * [T]mpfs installieren
+ * [P]iface installieren
+ * [] zurueck zum Hauptmenue
+* [D]oorPi installieren
+* [R]eboot
+* [] Beenden
