@@ -21,9 +21,9 @@ Action = statusfile
 [message] = last status: %Y-%m-%d %H-%M-%S
 ***
 #### Exception NameError: list index out of range
-Die Pins wurden falsch definiert.
-Bei PiFace lautet diese 0,1,2 und bei GPIO könnt ihr diese [HIER](http://www.element14.com/community/servlet/JiveServlet/previewBody/68203-102-6-294412/GPIO.png) nachlesen. Beachtet dass bei GPIO die Pin Nummer angegeben wird und nicht der GPIO Port!
+The GPIO pins are defined wrong.
+If you use a PiFace they are 0,1,2 and without you can read the GPIO pins [here](http://www.element14.com/community/servlet/JiveServlet/previewBody/68203-102-6-294412/GPIO.png). Pay attention that you use the pin number and not the number of GPIO port!
 ***
 #### [action.handler] error while fire action PjsipHandleEventsAction with args () and kwargs {'timeout': 50} for event_name OnTimeTick
-Kommt vor wenn man DoorPi beenden will aber mit dem KeyboardInterrupt den handler von pjsua erwischt.
-Ist nicht schlimm, der wird kurz darauf wieder aufgerufen!
+This error occurs if you want to stop DoorPi, but you interrupt with your input pjsua.
+It's not bad. It will restart after some seconds.
