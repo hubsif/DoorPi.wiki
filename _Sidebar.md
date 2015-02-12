@@ -1,3 +1,4 @@
+[Home](https://github.com/motom001/DoorPi/wiki)
 Inhaltsverzeichnis
 * [Installation](https://github.com/motom001/DoorPi/wiki/Installation-DE)
  * [speziell für BananaPi (Pro)](https://github.com/motom001/DoorPi/wiki/BananaPi-(Pro)-DE)
