@@ -14,3 +14,4 @@ This wiki is currently under construction and gets extended as soon as possible.
 Some informations aren't translated at the moment.
 * [installation](https://github.com/motom001/DoorPi/wiki/Installation-EN)
  * [specific for BananaPi (Pro)](https://github.com/motom001/DoorPi/wiki/BananaPi-(Pro)-EN)
+* [FAQ](https://github.com/motom001/DoorPi/wiki/FAQ-EN)
