@@ -20,3 +20,24 @@
 4. Follow the on-screen instructions. (Install the "Abhängigkeiten" and "DoorPi", optional "PiFace")
 5. Wait until the installation is finished. This may take a while.
 6. Now you can edit your configuration with `sudo nano /home/DoorPI/conf/doorpi.cfg`
+
+short form for downloading the installer and starting the script:
+`sudo apt-get install -y wget && 
+wget http://raspberrypi.roxxs.org/EPSPi/packs/DoorPI.sh && 
+sudo chmod +x DoorPI.sh && 
+sudo ./DoorPI.sh`
+
+Navigation-tree inside the script:
+* [O]S Menue
+ * [O]s upgrade
+ * [F]irmware upgrade
+ * [R]eboot
+ * [] zurueck zum Hauptmenü - back to the main menu 
+* [A]bhaengigkeiten installieren - install dependencies
+ * [A]bhaengigkeiten installieren - install dependencies
+ * [T]mpfs installieren - install tmpfs
+ * [P]iface installieren - install PiFace
+ * [] zurueck zum Hauptmenü - back to the main menu
+* [D]oorPi installieren - install DoorPi
+* [R]eboot
+* [] Beenden - quit
