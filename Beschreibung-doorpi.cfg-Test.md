@@ -33,6 +33,6 @@ Sie sollte wie folgt aufgebaut sein:
     realm = fritz.box
 
 Diese Informationen müsste ihr an eure Bedürfnisse anpassen.
-Die Sektion SIP-Phone bietet noch zusätzliche Konfigurationsmöglichkeiten die ihr unter [Sektion SIP-Phone](https://github.com/motom001/DoorPi/wiki/Section-%5BSIP-Phone%5D) nachlesen könnt.
+Die [Sektion SIP-Phone](https://github.com/motom001/DoorPi/wiki/Section-%5BSIP-Phone%5D) bietet noch zusätzliche Konfigurationsmöglichkeiten die ihr dort auch nachlesen könnt.
 #### DoorPi
 #### InputPins
