@@ -22,10 +22,12 @@
 6. Now you can edit your configuration with `sudo nano /home/DoorPI/conf/doorpi.cfg`
 
 short form for downloading the installer and starting the script:
-```sudo apt-get install -y wget && 
+```
+sudo apt-get install -y wget && 
 wget http://raspberrypi.roxxs.org/EPSPi/packs/DoorPI.sh && 
 sudo chmod +x DoorPI.sh && 
-sudo ./DoorPI.sh```
+sudo ./DoorPI.sh
+```
 
 Navigation-tree inside the script:
 * [O]S Menue
