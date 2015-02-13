@@ -15,3 +15,10 @@ Beispiel:
     
     [Sektion2]
     Schlüssel = Wert mit Sonderzeichen (; - . +) und [ sowie ]
+
+Die Konfigurationsdatei besteht aus erforderlichen und optionalen Abschnitten. Diese sollen nun näher erklärt werden.
+In der Konfigurationsdatei wird (neben der Grundkonfiguration) festgelegt, wie (= Aktionen) auf Ereignisse (= Events) reagiert werden soll.
+
+***
+### Erforderliche Sektionen
+#### DoorPi
