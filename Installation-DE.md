@@ -39,10 +39,15 @@ Navigations-Baum:
  * [R]eboot
  * [] zurueck zum Hauptmenue
 * [A]bhaengigkeiten installieren
- * [A]bhaengigkeiten installieren
- * [T]mpfs installieren
+ * ___[A]bhaengigkeiten installieren___
+ * ___[T]mpfs installieren___
  * [P]iface installieren
  * [] zurueck zum Hauptmenue
-* [D]oorPi installieren
+* ___[D]oorPi installieren___
 * [R]eboot
 * [] Beenden
+
+Pflicht-Punkte sind fett und kursiv dargestellt. Alles andere ist optional.
+
+
+_last checked by motom001 @ 2015-02-17_
