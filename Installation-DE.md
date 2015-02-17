@@ -50,4 +50,4 @@ Navigations-Baum:
 Pflicht-Punkte sind fett und kursiv dargestellt. Alles andere ist optional.
 
 
-_last checked by motom001 @ 2015-02-17_
+_zuletzt durch motom001 @ 2015-02-17 auf RPi 2 getestet und installiert_
