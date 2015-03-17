@@ -34,8 +34,12 @@ Sie sollte wie folgt aufgebaut sein:
 
 Diese Informationen müsste ihr an eure Bedürfnisse anpassen.
 Die [Sektion SIP-Phone](https://github.com/motom001/DoorPi/wiki/Section-%5BSIP-Phone%5D) bietet noch zusätzliche Konfigurationsmöglichkeiten die ihr dort auch nachlesen könnt.
+#### InputPins
 #### DoorPi
 Die Sektion DoorPi beinhaltet verschieden Funktionen, die nicht ausdrücklich zu einem anderen Bereich gehören. So habt ihr hier die Möglichkeit die Konfiguration für einen Wählton, die Aufnahmefunktion etc.
 #####is_alive_led
 Bestimmt einen Ausgang (der auch bei Outputpins definiert sein muss) der im Sekundentakt blinkt und somit anzeigt, dass DoorPi noch aktiv ist.
-#### InputPins
+#####dialtone
+Der dialtone ist optional und wird falls er angelegt ist, nach dem Drücken des Klingelkopfs an der Sprachanlage bis abgenommen wird wiedergegeben. Falls ihr einen Pfad angebt, jedoch keine Datei vorhanden ist, wird ein Ton angelegt.
+#####records
+
