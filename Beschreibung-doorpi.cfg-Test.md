@@ -49,5 +49,7 @@ Ein optionaler Parameter zu einem gültigen Dateinamen, unter dem die Gespräche
 *     %H - Stunde im 24-Stundenformat
 *     %M - Minute zweistellig
 *     %S - Sekunde zweistellig
+
 Zusätzlich gibt es den Platzhalter %LastKey%, der durch die Pin-Nummer ersetzt wird, die gedrückt wurde. So lässt sich erkennen, wann wo geklingt wurde. Zusätzlich sind diese Angaben natürlich auch in der Log-Datei zu finden.
+
 Andere Platzhalter sind zu finden unter: [https://docs.python.org/2/library/datetime.html#strftime-strptime-behavior](https://docs.python.org/2/library/datetime.html#strftime-strptime-behavior)
