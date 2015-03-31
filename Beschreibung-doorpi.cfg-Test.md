@@ -36,13 +36,13 @@ Diese Informationen müsste ihr an eure Bedürfnisse anpassen.
 Die [Sektion SIP-Phone](https://github.com/motom001/DoorPi/wiki/Section-%5BSIP-Phone%5D) bietet noch zusätzliche Konfigurationsmöglichkeiten die ihr dort auch nachlesen könnt.
 #### keyboards
 Es wird mindestens ein Keyboard benötigt um DoorPi verwenden zu können, jedoch können **nur das Virtuelle und ein Weiteres** gleichzeitig verwendet werden!
-`[keyboards]
-virtuell = filesystem
-prodsystem = gpio`
+    [keyboards]
+    virtuell = filesystem
+    prodsystem = gpio
 #### InputPins
 Die InputPins sind sozusagen die Auslöser für eine Aktion, wenn PIN 13 z.B. geschaltet wird, wird die Nummer **613 gewählt.
-`[prodsystem_InputPins]
-13 = call:**613`
+    [prodsystem_InputPins]
+    13 = call:**613
 #### DoorPi
 Die Sektion DoorPi beinhaltet verschieden Funktionen, die nicht ausdrücklich zu einem anderen Bereich gehören. So habt ihr hier die Möglichkeit die Konfiguration für einen Wählton, die Aufnahmefunktion etc.
 #####is_alive_led
