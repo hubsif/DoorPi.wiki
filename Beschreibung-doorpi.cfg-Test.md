@@ -48,6 +48,13 @@ Die InputPins sind sozusagen die Auslöser für eine Aktion, wenn PIN 13 z.B. ge
     13 = call:**613
 
 #### DoorPi
+
+    [DoorPi]
+    is_alive_led = Blink LED
+    dialtone = !BASEPATH!/doorpi/media/ShortDialTone.wav
+    records = !BASEPATH!/records/!LastKey!/%Y-%m-%d_%H-%M-%S.wav
+    record_while_dialing = true
+
 Die Sektion DoorPi beinhaltet verschieden Funktionen, die nicht ausdrücklich zu einem anderen Bereich gehören. So habt ihr hier die Möglichkeit die Konfiguration für einen Wählton, die Aufnahmefunktion etc.
 #####is_alive_led
 Bestimmt einen Ausgang (der auch bei Outputpins definiert sein muss) der im Sekundentakt blinkt und somit anzeigt, dass DoorPi noch aktiv ist.
