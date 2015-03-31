@@ -34,7 +34,15 @@ Sie sollte wie folgt aufgebaut sein:
 
 Diese Informationen müsste ihr an eure Bedürfnisse anpassen.
 Die [Sektion SIP-Phone](https://github.com/motom001/DoorPi/wiki/Section-%5BSIP-Phone%5D) bietet noch zusätzliche Konfigurationsmöglichkeiten die ihr dort auch nachlesen könnt.
+#### keyboards
+Es wird mindestens ein Keyboard benötigt um DoorPi verwenden zu können, jedoch können **nur das Virtuelle und ein Weiteres** gleichzeitig verwendet werden!
+`[keyboards]
+virtuell = filesystem
+prodsystem = gpio`
 #### InputPins
+Die InputPins sind sozusagen die Auslöser für eine Aktion, wenn PIN 13 z.B. geschaltet wird, wird die Nummer **613 gewählt.
+`[prodsystem_InputPins]
+13 = call:**613`
 #### DoorPi
 Die Sektion DoorPi beinhaltet verschieden Funktionen, die nicht ausdrücklich zu einem anderen Bereich gehören. So habt ihr hier die Möglichkeit die Konfiguration für einen Wählton, die Aufnahmefunktion etc.
 #####is_alive_led
@@ -53,3 +61,6 @@ Ein optionaler Parameter zu einem gültigen Dateinamen, unter dem die Gespräche
 Zusätzlich gibt es den Platzhalter %LastKey%, der durch die Pin-Nummer ersetzt wird, die gedrückt wurde. So lässt sich erkennen, wann wo geklingt wurde. Zusätzlich sind diese Angaben natürlich auch in der Log-Datei zu finden.
 
 Andere Platzhalter sind zu finden unter: [https://docs.python.org/2/library/datetime.html#strftime-strptime-behavior](https://docs.python.org/2/library/datetime.html#strftime-strptime-behavior)
+######record_while_dialing
+Ein optionaler Parameter der true oder false annehmen kann. Bei true wird die Aufnahme von records bereits mit dem Drücken der Klingeltaste gestartet. Bei False wird erst begonnen, wenn das Gespräch hergestellt wurde. Beides natürlich nur, wenn records überhaupt gesetzt ist.
+### Optionale Sektionen
