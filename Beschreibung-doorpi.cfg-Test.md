@@ -42,4 +42,12 @@ Bestimmt einen Ausgang (der auch bei Outputpins definiert sein muss) der im Seku
 #####dialtone
 Der dialtone ist optional und wird falls er angelegt ist, nach dem Drücken des Klingelkopfs an der Sprachanlage bis abgenommen wird wiedergegeben. Falls ihr einen Pfad angebt, jedoch keine Datei vorhanden ist, wird ein Ton angelegt.
 #####records
-
+Ein optionaler Parameter zu einem gültigen Dateinamen, unter dem die Gespräche aufgezeichnet werden. Wenn der Parameter leer ist, werden keine Gespräche aufgezeichnet. Der Parameter wird zur Erstellung der Record-Datei mit strftime geparst und kann somit z.B. folgende Platzhalter enthalten:
+*     %Y - Jahr vierstellig
+*     %m - Monat zweistellig
+*     %d - Tag zweistellig
+*     %H - Stunde im 24-Stundenformat
+*     %M - Minute zweistellig
+*     %S - Sekunde zweistellig
+Zusätzlich gibt es den Platzhalter %LastKey%, der durch die Pin-Nummer ersetzt wird, die gedrückt wurde. So lässt sich erkennen, wann wo geklingt wurde. Zusätzlich sind diese Angaben natürlich auch in der Log-Datei zu finden.
+Andere Platzhalter sind zu finden unter: [https://docs.python.org/2/library/datetime.html#strftime-strptime-behavior](https://docs.python.org/2/library/datetime.html#strftime-strptime-behavior)
