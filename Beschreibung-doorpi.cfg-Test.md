@@ -67,4 +67,4 @@ Zusätzlich gibt es den Platzhalter %LastKey%, der durch die Pin-Nummer ersetzt 
 Andere Platzhalter sind zu finden unter: [https://docs.python.org/2/library/datetime.html#strftime-strptime-behavior](https://docs.python.org/2/library/datetime.html#strftime-strptime-behavior)
 ######record_while_dialing
 Ein optionaler Parameter der true oder false annehmen kann. Bei true wird die Aufnahme von records bereits mit dem Drücken der Klingeltaste gestartet. Bei False wird erst begonnen, wenn das Gespräch hergestellt wurde. Beides natürlich nur, wenn records überhaupt gesetzt ist.
-### Optionale Sektionen
+### [Optionale Sektionen](https://github.com/motom001/DoorPi/wiki/doorpi.cfg-optionale-Sektionen)
