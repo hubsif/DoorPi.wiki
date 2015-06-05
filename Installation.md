@@ -1,8 +1,10 @@
 # Voraussetzungen
-* Raspberry Pi (oder anderer Einplatinencomputer) mit SD-Karte, Stromversorgug und installiertem Betriebssystem (diese Anleitung geht von Raspbian aus, Download und Installationsanleitung [hier](https://www.raspberrypi.org/downloads/))
+* Raspberry Pi (oder anderer Einplatinencomputer) mit SD-Karte, Stromversorgung und installiertem Betriebssystem (diese Anleitung geht von Raspbian aus, Download und Installationsanleitung [hier](https://www.raspberrypi.org/downloads/))
 * ALSA kompatibler Sound-Eingang u. -Ausgang, z.B. eine USB-Soundkarte an die Mikrofon und Lautsprechermodul angeschlossen werden
 * optional: Schaltrelais für den Türöffner, unterstützt wird das Schalten per GPIO (z.B. mit einem Relais Modul) und PiFace Digital
+* optional: Webcam für Videoübertragung (z.B. die Raspberry Pi Camera)
 * optional: RFID-Modul, unterstützt wird derzeit das RDM6300
+* außerdem kann weitere Hardware, wie z.B. Außenbeleuchtung, per GPIO geschaltet werden
 
 # Installation
 *Anmerkung: Das Installationsskript für die automatische Installation ist momentan veraltet und nur für die Einrichtung mit der derzeit nicht lauffähigen PJSUA Bibliothek vorgesehen. Deshalb wird die manuelle Installation empfohlen.*
@@ -14,11 +16,12 @@ Um DoorPi im Hintergrund laufen zu lassen, wird das Python Daemon Paket benötig
     sudo apt-get install python-daemon
 
 #### SIP-Bibliothek
-Grundsätzlich kann bei DoorPi zwischen zwei Bibliotheken für das SIP-Protokoll gewählt werden. Derzeit funktioniert DoorPi jedoch nicht 100%ig mit PJSUA. Zudem liegt der Entwicklungsfokus auf Linphone Python und auch Videoübertragung wird nur mit diesem unterstützt.
+Grundsätzlich kann bei DoorPi zwischen zwei Bibliotheken für das SIP-Protokoll gewählt werden. Derzeit funktioniert DoorPi jedoch nicht 100%ig mit PJSUA, weshalb Linphone Python empfohlen wird. Zudem liegt der Entwicklungsfokus auf Linphone Python und auch Videoübertragung wird nur mit diesem unterstützt.
 
 ##### Linphone Python
-Die Installation von Linphone Python ist hier dokumentiert: https://wiki.linphone.org/wiki/index.php/Raspberrypi:start
-Hier die Befehle für die zur Zeit der Verfassung gültigen Version zusammengefasst:
+Die Installation von Linphone Python ist hier dokumentiert: [Raspberrypi:start](https://wiki.linphone.org/wiki/index.php/Raspberrypi:start)
+
+Hier zusammengefasst die Befehle für die zur Zeit der Verfassung aktuellen Version:
 
     wget http://linphone.org/releases/linphone-python-raspberry/linphone4raspberry-3.8.0-cp27-none-any.whl
     sudo apt-get install python-setuptools
@@ -27,7 +30,7 @@ Hier die Befehle für die zur Zeit der Verfassung gültigen Version zusammengefa
     sudo pip install --upgrade pip
     sudo pip install linphone4raspberry-3.8.0-cp27-none-any.whl
 
-##### PJSUA Python Modul
+##### alternativ: PJSUA Python Modul
 Anleitung folgt. Bitte solange das Installationsskript verwenden.
 
 #### optional: Python Watchdog
@@ -56,3 +59,50 @@ Jetzt noch DoorPi als Service installieren:
     sudo cp docs/service/doorpi /etc/init.d/
     sudo update-rc.d doorpi defaults
 
+## Video
+Für Videounterstützung kann jede Video4Linux kompatible Cam verwendet werden. Bei den meisten USB Cams sollte der Treiber automatisch geladen werden. Im Fall der Raspberry Pi Camera muss diese jedoch erst mit Hilfe von `raspi-config` aktiviert und anschließend das Kernel-Modul geladen werden:
+
+    sudo modprobe bcm2835-v4l2
+
+Durch einen Eintrag in der `/etc/modules` wird das Modul automatisch beim Starten geladen:
+
+    echo bcm2835-v4l2 >> /etc/modules
+
+## RFID
+Anleitung folgt
+
+## Installation per Skript (alte Anleitung)
+### Installation von DoorPi
+1. Kopiert euch das Installationskript mittels `wget http://raspberrypi.roxxs.org/EPSPi/packs/DoorPI.sh`
+2. Die Datei ausführbar machen mit `sudo chmod +x /home/pi/DoorPI.sh`
+3. Jetzt führt ihr sie mittels `sudo ./DoorPI.sh` aus.
+4. Folgt den angezeigten Anweisungen. (Installiert die Abhängigkeiten und DoorPi, optional PiFace)
+5. Wartet ab bis die Installation beendet ist. Dies kann einige Zeit in Anspruch nehmen.
+6. Nun könnt ihr die Konfigurationsdatei mittels `sudo nano /home/DoorPI/conf/doorpi.cfg` bearbeiten.
+
+Kurzform um den Installer runter zu laden und mit sudo-Rechten zu starten:
+
+    sudo apt-get install -y wget && 
+    wget http://raspberrypi.roxxs.org/EPSPi/packs/DoorPI.sh && 
+    sudo chmod +x DoorPI.sh && 
+    sudo ./DoorPI.sh
+
+![DoorPI.sh Installer](http://www.meissner.me/DoorPi/Installer/Installer_DoorPi.sh.PNG)
+
+Navigations-Baum:
+
+* [O]S Menue
+ * [O]s upgrade
+ * [F]irmware upgrade
+ * [R]eboot
+ * [] zurueck zum Hauptmenue
+* [A]bhaengigkeiten installieren
+ * ___[A]bhaengigkeiten installieren___
+ * ___[T]mpfs installieren___
+ * [P]iface installieren
+ * [] zurueck zum Hauptmenue
+* ___[D]oorPi installieren___
+* [R]eboot
+* [] Beenden
+
+Pflicht-Punkte sind fett und kursiv dargestellt. Alles andere ist optional.
