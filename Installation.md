@@ -1,7 +1,7 @@
 [[_TOC_]]
 
 # Voraussetzungen
-* Raspberry Pi (oder anderer Einplatinencomputer) mit SD-Karte, Stromversorgung und installiertem Betriebssystem (diese Anleitung geht von Raspbian aus, Download und Installationsanleitung [hier](https://www.raspberrypi.org/downloads/))
+* Raspberry Pi (oder anderer Einplatinencomputer) mit SD-Karte, Stromversorgung und installiertem Betriebssystem. Diese Anleitung basiert auf einem vorinstalliertem Raspbian ([Download und Installationsanleitung](https://www.raspberrypi.org/downloads/)). Falls man die SIP-Anlage Asterisk direkt auf dem Pi laufen lassen möchte, ist [RasPBX](http://www.raspberry-asterisk.org) zu empfehlen.
 * ALSA kompatibler Sound-Eingang u. -Ausgang, z.B. eine USB-Soundkarte an die Mikrofon und Lautsprechermodul angeschlossen werden
 * empfohlen: SIP-Telefonanlage. Für Videoübertragung muss Video mit VP8 Passthrough unterstützt werden.
 * optional: Schaltrelais für den Türöffner, unterstützt wird das Schalten per GPIO (z.B. mit einem Relais Modul) und PiFace Digital
