@@ -2,8 +2,10 @@
 
 # Konfigurationsdatei
 
-Die Konfiguration von DoorPi erfolgt über eine Konfigurationsdatei. Beim Starten von DoorPi als Dienst wird die Datei `conf/doorpi.cfg` geladen.
-Beim Start von DoorPi über die Kommandozeile ist der Parameter `--configfile` erforderlich und muss mit absolutem Pfad auf eine Konfigurationsdatei verweisen. Wenn dieser Parameter fehlt, oder die Konfigurationsdatei nicht lesbar ist, wird DoorPi mit entsprechender Fehlermeldung beendet.
+In der Konfigurationsdatei wird neben der Grundkonfiguration festgelegt, mit welchen Aktionen DoorPi auf Ereignisse reagieren soll.
+
+Beim automatischen Start von DoorPi als Dienst wird standardmäßig die Datei `conf/doorpi.cfg` geladen.
+Beim manuellen Start von DoorPi über die Kommandozeile ist der Parameter `--configfile` erforderlich und muss mit absolutem Pfad auf eine Konfigurationsdatei verweisen. Wenn dieser Parameter fehlt, oder die Konfigurationsdatei nicht lesbar ist, wird DoorPi mit entsprechender Fehlermeldung beendet.
 
 ## Syntax
 DoorPi wird über eine Konfigurationsdatei nach dem Schema einer Windows-ini-Datei konfiguriert.
@@ -34,17 +36,36 @@ DoorPi unterstützt verschiedene Arten von Ein-/Ausgabegeräten mit denen Schalt
 * `filesystem`: Steuerung von virtuellen Ein-/Ausgängen über Dateien
 * `rdm6300`: RFID Modul RDM6300 als Eingang
 
-Die gewünschten Keyboards werden in der Sektion `[keyboards]` definiert. Der Schlüssel legt den Namen des Keyboards für die weitere Konfiguration fest, der Wert bestimmt dessen Typ. Beispiel:
+Die gewünschten Keyboards werden in der Sektion `[keyboards]` definiert. Der Schlüssel legt den Namen des Keyboards für die weitere Verwendung fest, der Wert bestimmt das zu verwendende Modul. Beispiel:
 
     [keyboards]
     onboardpins = gpio
 
 Hiermit wird ein Keyboard mit dem Namen _onboardpins_ definiert, das das GPIO Modul verwendet.
 
-### Eingänge
+Um die Grundkonfiguration des jeweiligen Keyboards vorzunehmen, beginnt man eine Sektion mit dem Namen des Keyboards gefolgt von `_keyboard`, in diesem Beispiel also:
 
+    [onboardpins_keyboard]
+    bouncetime = 200
+
+Mit dieser Einstellung legt man eine Entprellungszeit von 200ms für das GPIO-Keyboard _onboardpins_ fest.
+TODO: DETAILS IN DER DOKU
 
 ### Ausgänge
+Die Definition der Ausgänge, die man verwenden möchte, nimmt man in der Sektion `<keyboardname>_OutputPins` vor. Dabei gibt man als Schlüssel einen Ausgang des Keyboards und als Wert einen beliebigen Namen an:
+
+    [onboardpins_OutputPins]
+    16 = Tueroffner
+
+Die Ausgänge, die man hier definiert hat, können in der weiteren Konfiguration dann mit dem zugewiesenen Namen verwendet werden.
+
+### Eingänge
+Um den Eingängen Aktionen zuzuweisen, beginnt man eine Sektion `<keyboardname_InputPins`. Hier weist man einem Eingang eine bestimmte Aktion zu. Zu beachten ist, dass jedem Eingang momentan nur eine Aktion zugewiesen werden kann. Beispiel:
+
+    [onboardpins_InputPins]
+    11 = call:123
+
+In diesem Beispiel ruft Doorpi bei der Auslösung von Pin 11 die SIP-Nummer "123" an.
 
 
 
@@ -54,7 +75,7 @@ Hiermit wird ein Keyboard mit dem Namen _onboardpins_ definiert, das das GPIO Mo
 
 
 
-In der Konfigurationsdatei wird (neben der Grundkonfiguration) festgelegt, wie (= Aktionen) auf Ereignisse (= Events) reagiert werden soll.
+
 
 ####Übersicht der erforderlichen Sektionen
 * [DoorPi](#DoorPi)** (Grundkonfiguration DoorPi selbst)
