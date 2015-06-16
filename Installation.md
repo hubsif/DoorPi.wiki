@@ -1,6 +1,4 @@
-[[_TOC_]]
-
-# Voraussetzungen
+## Voraussetzungen
 * Raspberry Pi (oder anderer Einplatinencomputer) mit SD-Karte, Stromversorgung und installiertem Betriebssystem. Diese Anleitung basiert auf einem vorinstalliertem Raspbian ([Download und Installationsanleitung](https://www.raspberrypi.org/downloads/)). Falls man die SIP-Anlage Asterisk direkt auf dem Pi laufen lassen möchte, ist [RasPBX](http://www.raspberry-asterisk.org) zu empfehlen.
 * ALSA kompatibler Sound-Eingang u. -Ausgang, z.B. eine USB-Soundkarte an die Mikrofon und Lautsprechermodul angeschlossen werden
 * empfohlen: SIP-Telefonanlage. Für Videoübertragung muss Video mit VP8 Passthrough unterstützt werden.
@@ -76,7 +74,7 @@ Jetzt noch DoorPi als System-Dienst installieren und beim Booten aktivieren:
     sudo cp docs/service/doorpi /etc/init.d/
     sudo update-rc.d doorpi defaults
 
-## Video
+### Video
 Für Videounterstützung kann jede Video4Linux kompatible Cam verwendet werden. Bei den meisten USB Cams sollte der Treiber automatisch geladen werden. Im Fall der Raspberry Pi Camera muss diese jedoch erst mit Hilfe von `raspi-config` aktiviert und anschließend das Kernel-Modul geladen werden:
 
     sudo raspi-config
@@ -86,9 +84,11 @@ Durch einen Eintrag in der `/etc/modules` wird das Modul automatisch beim Starte
 
     echo bcm2835-v4l2 >> /etc/modules
 
-## RFID
+### RFID
 Anleitung folgt
 
+
+***
 
 ***
 
