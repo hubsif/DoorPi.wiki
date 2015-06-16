@@ -24,6 +24,3 @@ Action = statusfile
 Die Pins wurden falsch definiert.
 Bei PiFace lautet diese 0,1,2 und bei GPIO könnt ihr diese [HIER](http://www.element14.com/community/servlet/JiveServlet/previewBody/68203-102-6-294412/GPIO.png) nachlesen. Beachtet dass bei GPIO die Pin Nummer angegeben wird und nicht der GPIO Port!
 ***
-#### [action.handler] error while fire action PjsipHandleEventsAction with args () and kwargs {'timeout': 50} for event_name OnTimeTick
-Kommt vor wenn man DoorPi beenden will aber mit dem KeyboardInterrupt den handler von pjsua erwischt.
-Ist nicht schlimm, der wird kurz darauf wieder aufgerufen!
