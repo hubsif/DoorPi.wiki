@@ -1,0 +1,1 @@
+template for doorpi.cfg wiki page
