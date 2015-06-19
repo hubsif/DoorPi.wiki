@@ -31,7 +31,46 @@
  <tr><td></td><td>WAV-Datei die beim Anklingeln abgespielt wird. Falls die Datei nicht existiert aber angegeben ist, wird ein "tuten" generiert und als Datei abgespeichert.</td></tr>
 </table>
 
+### [SIP-Phone]
+<table>
+ <tr><td>Schlüssel</td><td><b>sipphonetyp</b></td></tr>
+ <tr><td>Wert</td><td>linphone, dummy, (pjsua)</td></tr>
+ <tr><td>Vorgabe</td>dummy<td></td></tr>
+ <tr><td></td><td>Setzt die zu verwendende SIP-Implementierung. Da <i>pjsua</i> derzeit nicht vollständig funktioniert, wird <i>linphone</i> empfohlen. Falls kein SIP verwendet werden soll, kann <i>dummy</i> gesetzt werden</td></tr>
+</table>
 
+Die folgenden Parameter beziehen sich auf den sipphonetyp <i>linphone</i>:
+
+<table>
+ <tr><td>Schlüssel</td><td><b>server</b></td></tr>
+ <tr><td>Wert</td><td><i>Adresse des SIP-Servers</i></td></tr>
+ <tr><td>Vorgabe</td><td>-</td></tr>
+ <tr><td></td><td>Hostname oder IP des SIP-Servers. Wird kein Server angegeben, wird DoorPi im "standalone"-Modus gestartet.</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td><b>username</b></td></tr>
+ <tr><td>Wert</td><td><i>Anmeldename des SIP-Accounts</i></td></tr>
+ <tr><td>Vorgabe</td><td>-</td></tr>
+ <tr><td></td><td></td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td><b>password</b></td></tr>
+ <tr><td>Wert</td><td><i>Passwort des SIP-Accounts</i></td></tr>
+ <tr><td>Vorgabe</td><td><i>username</i></td></tr>
+ <tr><td></td><td></td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td><b>realm</b></td></tr>
+ <tr><td>Wert</td><td><i>SIP-Realm</i></td></tr>
+ <tr><td>Vorgabe</td><td><i>server</i></td></tr>
+ <tr><td></td><td>Wird bei den meisten SIP-Anlagen nicht verwendet.</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td><b>identity</b></td></tr>
+ <tr><td>Wert</td><td><i>SIP-Nickname</i></td></tr>
+ <tr><td>Vorgabe</td><td>DoorPi</td></tr>
+ <tr><td></td><td>Die vollständige SIP-Identität setzt DoorPi wie folgt zusammen: "<i>identity</i> &lt;sip:<i>username</i>@<i>server</i>&gt;"</td></tr>
+</table>
 
 <table>
  <tr><td>Schlüssel</td><td><b></b></td></tr>
