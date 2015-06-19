@@ -35,12 +35,12 @@
 <table>
  <tr><td>Schlüssel</td><td><b>sipphonetyp</b></td></tr>
  <tr><td>Wert</td><td>linphone, dummy, (pjsua)</td></tr>
- <tr><td>Vorgabe</td>dummy<td></td></tr>
- <tr><td></td><td>Setzt die zu verwendende SIP-Implementierung. Da <i>pjsua</i> derzeit nicht vollständig funktioniert, wird <i>linphone</i> empfohlen. Falls kein SIP verwendet werden soll, kann <i>dummy</i> gesetzt werden</td></tr>
+ <tr><td>Vorgabe</td><td>dummy</td></tr>
+ <tr><td></td><td>Wählt die zu verwendende SIP-Implementierung. Da <i>pjsua</i> derzeit nicht vollständig funktioniert, wird <i>linphone</i> empfohlen. Falls kein SIP verwendet werden soll, kann <i>dummy</i> gesetzt werden</td></tr>
 </table>
 
 Die folgenden Parameter beziehen sich auf den sipphonetyp <i>linphone</i>:
-#### SIP-Accountinformationen
+#### SIP-Einstellungen
 <table>
  <tr><td>Schlüssel</td><td><b>server</b></td></tr>
  <tr><td>Wert</td><td><i>Adresse des SIP-Servers</i></td></tr>
@@ -83,6 +83,12 @@ Die folgenden Parameter beziehen sich auf den sipphonetyp <i>linphone</i>:
  <tr><td>Vorgabe</td><td>-</td></tr>
  <tr><td></td><td>STUN Server (für NAT Informationen)</td></tr>
 </table>
+<table>
+ <tr><td>Schlüssel</td><td><b>FirewallPolicy</b></td></tr>
+ <tr><td>Wert</td><td><i>Policy</i></td></tr>
+ <tr><td>Vorgabe</td><td>PolicyNoFirewall</td></tr>
+ <tr><td></td><td>siehe [hier](http://pythonhosted.org/linphone/api_reference.html#linphone-firewallpolicy)</td></tr>
+</table>
 
 #### Gerätekonfiguration
 ##### Audio
@@ -90,7 +96,7 @@ Die folgenden Parameter beziehen sich auf den sipphonetyp <i>linphone</i>:
  <tr><td>Schlüssel</td><td><b>capture_device</b></td></tr>
  <tr><td>Wert</td><td>ALSA: <i>Gerätename</i></td></tr>
  <tr><td>Vorgabe</td><td></i>Standardgerät</i></td></tr>
- <tr><td></td><td>Name des ALSA Geräts für den Soundeingang (Mikrofon)<br />
+ <tr><td></td><td>Name des ALSA Geräts für den Audioeingang (Mikrofon)<br />
 Eine Möglichkeit den Gerätenamen zu bestimmen ist der Aufruf von<br />
 <pre>cat /proc/asound/cards | grep ]: | sed 's/.* - //'</pre>
 Beispielausgabe:
@@ -101,29 +107,76 @@ Möchte man in diesem Fall das USB-Gerät verwenden, lautet die Konfigurationsze
 </td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b></b></td></tr>
- <tr><td>Wert</td><td><i></i></td></tr>
- <tr><td>Vorgabe</td><td></td></tr>
- <tr><td></td><td></td></tr>
+ <tr><td>Schlüssel</td><td><b>playback_device</b></td></tr>
+ <tr><td>Wert</td><td>ALSA: <i>Gerätename (vgl. "capture_device")</i></td></tr>
+ <tr><td>Vorgabe</td><td><i>Standardgerät</i></td></tr>
+ <tr><td></td><td>Name des ALSA Geräts für den Audioausgang</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b></b></td></tr>
- <tr><td>Wert</td><td><i></i></td></tr>
- <tr><td>Vorgabe</td><td></td></tr>
- <tr><td></td><td></td></tr>
+ <tr><td>Schlüssel</td><td><b>audio_codecs</b></td></tr>
+ <tr><td>Wert</td><td><i>Liste von Audio Codecs</i></td></tr>
+ <tr><td>Vorgabe</td><td>PCMA,PCMU</td></tr>
+ <tr><td></td><td>Kommaseparierte Liste von Audio Codecs</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b></b></td></tr>
- <tr><td>Wert</td><td><i></i></td></tr>
- <tr><td>Vorgabe</td><td></td></tr>
- <tr><td></td><td></td></tr>
+ <tr><td>Schlüssel</td><td><b>echo_cancellation_enabled</b></td></tr>
+ <tr><td>Wert</td><td><i>boolean (True/False)</i></td></tr>
+ <tr><td>Vorgabe</td><td>False</td></tr>
+ <tr><td></td><td>Aktiviert Echounterdrückung</td></tr>
+</table>
+
+##### Video
+<table>
+ <tr><td>Schlüssel</td><td><b>video_display_enabled</b></td></tr>
+ <tr><td>Wert</td><td><i>boolean (True/False)</i></td></tr>
+ <tr><td>Vorgabe</td><td>False</td></tr>
+ <tr><td></td><td>Aktiviert Video-Übertragung bei ausgehenden Anrufen.</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b></b></td></tr>
- <tr><td>Wert</td><td><i></i></td></tr>
- <tr><td>Vorgabe</td><td></td></tr>
- <tr><td></td><td></td></tr>
+ <tr><td>Schlüssel</td><td><b>video_device</b></td></tr>
+ <tr><td>Wert</td><td>V4L2: <i>Gerätepfad</i></td></tr>
+ <tr><td>Vorgabe</td><td>-</td></tr>
+ <tr><td></td><td>Pfad des V4L kompatiblen Videogeräts, z.B.
+<pre>
+V4L2: /dev/video0
+</pre>
+</td></tr>
 </table>
+<table>
+ <tr><td>Schlüssel</td><td><b>video_size</b></td></tr>
+ <tr><td>Wert</td><td><i>Videogröße</i></td></tr>
+ <tr><td>Vorgabe</td><td>-</td></tr>
+ <tr><td></td><td>Videoauflösung, mögliche Werte:<br />
+1080p, uxga, sxga-, 720p, xga, svga, 4cif, vga, cif, qvga, qcif
+</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td><b>video_codecs</b></td></tr>
+ <tr><td>Wert</td><td><i>Liste von Video Codecs</i></td></tr>
+ <tr><td>Vorgabe</td><td>VP8</td></tr>
+ <tr><td></td><td>Kommaseparierte Liste von Video Codecs</td></tr>
+</table>
+
+#### Anrufeinstellungen
+<table>
+ <tr><td>Schlüssel</td><td><b>call_timeout</b></td></tr>
+ <tr><td>Wert</td><td><i>Zeit in Sekunden</i></td></tr>
+ <tr><td>Vorgabe</td><td>15</td></tr>
+ <tr><td></td><td>Zeit wie lange DoorPi anklingelt</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td><b>max_call_time</b></td></tr>
+ <tr><td>Wert</td><td><i>Zeit in Sekunden</i></td></tr>
+ <tr><td>Vorgabe</td><td>120</td></tr>
+ <tr><td></td><td>Maximale Anrufdauer. Nach Ablauf dieser Zeit legt DoorPi auf.</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td><b>ua.max_calls</b></td></tr>
+ <tr><td>Wert</td><td><i>Anzahl</i></td></tr>
+ <tr><td>Vorgabe</td><td>2</td></tr>
+ <tr><td></td><td>Anzahl der gleichzeitig möglichen Anrufe</td></tr>
+</table>
+
 
 <table>
  <tr><td>Schlüssel</td><td><b></b></td></tr>
