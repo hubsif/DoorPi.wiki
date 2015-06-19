@@ -1,31 +1,31 @@
 ### [DoorPi]
 
 <table>
- <tr><td>Schlüssel</td><td><b>is_alive_led</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>is_alive_led</b></td></tr>
  <tr><td>Wert</td><td><i>OutputPin<i></td></tr>
  <tr><td>Vorgabe</td><td> - </td></tr>
  <tr><td></td><td>Setzt <i>OutputPin</i> jede Sekunde high bzw. low, z.B. um eine LED blinken zu lassen.</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b>eventlog</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>eventlog</b></td></tr>
  <tr><td>Wert</td><td><i>Dateiname</i></td></tr>
  <tr><td>Vorgabe</td><td>!BASEPATH!/conf/eventlog.db</td></tr>
  <tr><td></td><td>Eventlog Datenbank Datei in der alle Events aufgezeichnet werden</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b>records</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>records</b></td></tr>
  <tr><td>Wert</td><td><i>Dateiname</i></td></tr>
  <tr><td>Vorgabe</td><td> - </td></tr>
  <tr><td></td><td>Dateiname bzw. -pattern für Gesprächsaufzeichnungen. Beispiel: <i>!BASEPATH!/recordings/!LastKey!/%Y-%m-%d_%H-%M-%S.wav</i></td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b>record_while_dialing</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>record_while_dialing</b></td></tr>
  <tr><td>Wert</td><td><i>boolean (True/False)</i></td></tr>
  <tr><td>Vorgabe</td><td><i>False</i></td></tr>
  <tr><td></td><td>Wenn <i>True</i> werden Aufzeichnungen schon beim Gesprächsaufbau begonnen, ansonsten erst nachdem ein Gespräch verbunden ist.</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b>dialtone</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>dialtone</b></td></tr>
  <tr><td>Wert</td><td><i>Dateiname (WAV)</i></td></tr>
  <tr><td>Vorgabe</td><td> - </td></tr>
  <tr><td></td><td>WAV-Datei die beim Anklingeln abgespielt wird. Falls die Datei nicht existiert aber angegeben ist, wird ein "tuten" generiert und als Datei abgespeichert.</td></tr>
@@ -33,7 +33,7 @@
 
 ### [SIP-Phone]
 <table>
- <tr><td>Schlüssel</td><td><b>sipphonetyp</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>sipphonetyp</b></td></tr>
  <tr><td>Wert</td><td>linphone, dummy, (pjsua)</td></tr>
  <tr><td>Vorgabe</td><td>dummy</td></tr>
  <tr><td></td><td>Wählt die zu verwendende SIP-Implementierung. Da <i>pjsua</i> derzeit nicht vollständig funktioniert, wird <i>linphone</i> empfohlen. Falls kein SIP verwendet werden soll, kann <i>dummy</i> gesetzt werden</td></tr>
@@ -42,49 +42,49 @@
 Die folgenden Parameter beziehen sich auf den sipphonetyp <i>linphone</i>:
 #### SIP-Einstellungen
 <table>
- <tr><td>Schlüssel</td><td><b>server</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>server</b></td></tr>
  <tr><td>Wert</td><td><i>Adresse des SIP-Servers</i></td></tr>
  <tr><td>Vorgabe</td><td>-</td></tr>
  <tr><td></td><td>Hostname oder IP des SIP-Servers. Wird kein Server angegeben, wird DoorPi im "standalone"-Modus gestartet.</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b>username</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>username</b></td></tr>
  <tr><td>Wert</td><td><i>Benutzername</i></td></tr>
  <tr><td>Vorgabe</td><td>-</td></tr>
  <tr><td></td><td>Benutzername des SIP-Accounts</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b>password</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>password</b></td></tr>
  <tr><td>Wert</td><td><i>Passwort</i></td></tr>
  <tr><td>Vorgabe</td><td><i>username</i></td></tr>
  <tr><td></td><td>Passwort des SIP-Accounts</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b>realm</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>realm</b></td></tr>
  <tr><td>Wert</td><td><i>SIP-Realm</i></td></tr>
  <tr><td>Vorgabe</td><td><i>server</i></td></tr>
  <tr><td></td><td>Wird bei den meisten SIP-Anlagen nicht verwendet.</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b>identity</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>identity</b></td></tr>
  <tr><td>Wert</td><td><i>SIP-Nickname</i></td></tr>
  <tr><td>Vorgabe</td><td>DoorPi</td></tr>
  <tr><td></td><td>Die vollständige SIP-Identität setzt DoorPi wie folgt zusammen: "<i>identity</i> &lt;sip:<i>username</i>@<i>server</i>&gt;"</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b>local_port</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>local_port</b></td></tr>
  <tr><td>Wert</td><td><i>Port</i></td></tr>
  <tr><td>Vorgabe</td><td>5060</td></tr>
  <tr><td></td><td>Port auf dem der SIP-Client lauscht (z.B. für Verbindungen im standalone-Modus)</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b>stun_server</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>stun_server</b></td></tr>
  <tr><td>Wert</td><td><i>Serveradresse</i></td></tr>
  <tr><td>Vorgabe</td><td>-</td></tr>
  <tr><td></td><td>STUN Server (für NAT Informationen)</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b>FirewallPolicy</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>FirewallPolicy</b></td></tr>
  <tr><td>Wert</td><td><i>Policy</i></td></tr>
  <tr><td>Vorgabe</td><td>PolicyNoFirewall</td></tr>
  <tr><td></td><td>siehe [hier](http://pythonhosted.org/linphone/api_reference.html#linphone-firewallpolicy)</td></tr>
@@ -93,7 +93,7 @@ Die folgenden Parameter beziehen sich auf den sipphonetyp <i>linphone</i>:
 #### Gerätekonfiguration
 ##### Audio
 <table>
- <tr><td>Schlüssel</td><td><b>capture_device</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>capture_device</b></td></tr>
  <tr><td>Wert</td><td>ALSA: <i>Gerätename</i></td></tr>
  <tr><td>Vorgabe</td><td></i>Standardgerät</i></td></tr>
  <tr><td></td><td>Name des ALSA Geräts für den Audioeingang (Mikrofon)<br />
@@ -107,19 +107,19 @@ Möchte man in diesem Fall das USB-Gerät verwenden, lautet die Konfigurationsze
 </td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b>playback_device</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>playback_device</b></td></tr>
  <tr><td>Wert</td><td>ALSA: <i>Gerätename (vgl. "capture_device")</i></td></tr>
  <tr><td>Vorgabe</td><td><i>Standardgerät</i></td></tr>
  <tr><td></td><td>Name des ALSA Geräts für den Audioausgang</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b>audio_codecs</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>audio_codecs</b></td></tr>
  <tr><td>Wert</td><td><i>Liste von Audio Codecs</i></td></tr>
  <tr><td>Vorgabe</td><td>PCMA,PCMU</td></tr>
  <tr><td></td><td>Kommaseparierte Liste von Audio Codecs</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b>echo_cancellation_enabled</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>echo_cancellation_enabled</b></td></tr>
  <tr><td>Wert</td><td><i>boolean (True/False)</i></td></tr>
  <tr><td>Vorgabe</td><td>False</td></tr>
  <tr><td></td><td>Aktiviert Echounterdrückung</td></tr>
@@ -127,13 +127,13 @@ Möchte man in diesem Fall das USB-Gerät verwenden, lautet die Konfigurationsze
 
 ##### Video
 <table>
- <tr><td>Schlüssel</td><td><b>video_display_enabled</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>video_display_enabled</b></td></tr>
  <tr><td>Wert</td><td><i>boolean (True/False)</i></td></tr>
  <tr><td>Vorgabe</td><td>False</td></tr>
  <tr><td></td><td>Aktiviert Video-Übertragung bei ausgehenden Anrufen.</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b>video_device</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>video_device</b></td></tr>
  <tr><td>Wert</td><td>V4L2: <i>Gerätepfad</i></td></tr>
  <tr><td>Vorgabe</td><td>-</td></tr>
  <tr><td></td><td>Pfad des V4L kompatiblen Videogeräts, z.B.
@@ -143,7 +143,7 @@ V4L2: /dev/video0
 </td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b>video_size</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>video_size</b></td></tr>
  <tr><td>Wert</td><td><i>Videogröße</i></td></tr>
  <tr><td>Vorgabe</td><td>-</td></tr>
  <tr><td></td><td>Videoauflösung, mögliche Werte:<br />
@@ -151,7 +151,7 @@ V4L2: /dev/video0
 </td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b>video_codecs</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>video_codecs</b></td></tr>
  <tr><td>Wert</td><td><i>Liste von Video Codecs</i></td></tr>
  <tr><td>Vorgabe</td><td>VP8</td></tr>
  <tr><td></td><td>Kommaseparierte Liste von Video Codecs</td></tr>
@@ -159,19 +159,19 @@ V4L2: /dev/video0
 
 #### Anrufeinstellungen
 <table>
- <tr><td>Schlüssel</td><td><b>call_timeout</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>call_timeout</b></td></tr>
  <tr><td>Wert</td><td><i>Zeit in Sekunden</i></td></tr>
  <tr><td>Vorgabe</td><td>15</td></tr>
  <tr><td></td><td>Zeit wie lange DoorPi anklingelt</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b>max_call_time</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>max_call_time</b></td></tr>
  <tr><td>Wert</td><td><i>Zeit in Sekunden</i></td></tr>
  <tr><td>Vorgabe</td><td>120</td></tr>
  <tr><td></td><td>Maximale Anrufdauer. Nach Ablauf dieser Zeit legt DoorPi auf.</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td><b>ua.max_calls</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>ua.max_calls</b></td></tr>
  <tr><td>Wert</td><td><i>Anzahl</i></td></tr>
  <tr><td>Vorgabe</td><td>2</td></tr>
  <tr><td></td><td>Anzahl der gleichzeitig möglichen Anrufe</td></tr>
@@ -179,7 +179,7 @@ V4L2: /dev/video0
 
 
 <table>
- <tr><td>Schlüssel</td><td><b></b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b></b></td></tr>
  <tr><td>Wert</td><td><i></i></td></tr>
  <tr><td>Vorgabe</td><td></td></tr>
  <tr><td></td><td></td></tr>
