@@ -40,7 +40,7 @@
 </table>
 
 Die folgenden Parameter beziehen sich auf den sipphonetyp <i>linphone</i>:
-
+#### SIP-Accountinformationen
 <table>
  <tr><td>Schlüssel</td><td><b>server</b></td></tr>
  <tr><td>Wert</td><td><i>Adresse des SIP-Servers</i></td></tr>
@@ -49,15 +49,15 @@ Die folgenden Parameter beziehen sich auf den sipphonetyp <i>linphone</i>:
 </table>
 <table>
  <tr><td>Schlüssel</td><td><b>username</b></td></tr>
- <tr><td>Wert</td><td><i>Anmeldename des SIP-Accounts</i></td></tr>
+ <tr><td>Wert</td><td><i>Benutzername</i></td></tr>
  <tr><td>Vorgabe</td><td>-</td></tr>
- <tr><td></td><td></td></tr>
+ <tr><td></td><td>Benutzername des SIP-Accounts</td></tr>
 </table>
 <table>
  <tr><td>Schlüssel</td><td><b>password</b></td></tr>
- <tr><td>Wert</td><td><i>Passwort des SIP-Accounts</i></td></tr>
+ <tr><td>Wert</td><td><i>Passwort</i></td></tr>
  <tr><td>Vorgabe</td><td><i>username</i></td></tr>
- <tr><td></td><td></td></tr>
+ <tr><td></td><td>Passwort des SIP-Accounts</td></tr>
 </table>
 <table>
  <tr><td>Schlüssel</td><td><b>realm</b></td></tr>
@@ -70,6 +70,59 @@ Die folgenden Parameter beziehen sich auf den sipphonetyp <i>linphone</i>:
  <tr><td>Wert</td><td><i>SIP-Nickname</i></td></tr>
  <tr><td>Vorgabe</td><td>DoorPi</td></tr>
  <tr><td></td><td>Die vollständige SIP-Identität setzt DoorPi wie folgt zusammen: "<i>identity</i> &lt;sip:<i>username</i>@<i>server</i>&gt;"</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td><b>local_port</b></td></tr>
+ <tr><td>Wert</td><td><i>Port</i></td></tr>
+ <tr><td>Vorgabe</td><td>5060</td></tr>
+ <tr><td></td><td>Port auf dem der SIP-Client lauscht (z.B. für Verbindungen im standalone-Modus)</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td><b>stun_server</b></td></tr>
+ <tr><td>Wert</td><td><i>Serveradresse</i></td></tr>
+ <tr><td>Vorgabe</td><td>-</td></tr>
+ <tr><td></td><td>STUN Server (für NAT Informationen)</td></tr>
+</table>
+
+#### Gerätekonfiguration
+##### Audio
+<table>
+ <tr><td>Schlüssel</td><td><b>capture_device</b></td></tr>
+ <tr><td>Wert</td><td>ALSA: <i>Gerätename</i></td></tr>
+ <tr><td>Vorgabe</td><td></i>Standardgerät</i></td></tr>
+ <tr><td></td><td>Name des ALSA Geräts für den Soundeingang (Mikrofon)<br />
+Eine Möglichkeit den Gerätenamen zu bestimmen ist der Aufruf von<br />
+<pre>cat /proc/asound/cards | grep ]: | sed 's/.* - //'</pre>
+Beispielausgabe:
+<pre>bcm2835 ALSA
+C-Media USB Headphone Set</pre>
+Möchte man in diesem Fall das USB-Gerät verwenden, lautet die Konfigurationszeile:
+<pre>capture_device = ALSA: C-Media USB Headphone Set</pre>
+</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td><b></b></td></tr>
+ <tr><td>Wert</td><td><i></i></td></tr>
+ <tr><td>Vorgabe</td><td></td></tr>
+ <tr><td></td><td></td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td><b></b></td></tr>
+ <tr><td>Wert</td><td><i></i></td></tr>
+ <tr><td>Vorgabe</td><td></td></tr>
+ <tr><td></td><td></td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td><b></b></td></tr>
+ <tr><td>Wert</td><td><i></i></td></tr>
+ <tr><td>Vorgabe</td><td></td></tr>
+ <tr><td></td><td></td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td><b></b></td></tr>
+ <tr><td>Wert</td><td><i></i></td></tr>
+ <tr><td>Vorgabe</td><td></td></tr>
+ <tr><td></td><td></td></tr>
 </table>
 
 <table>
