@@ -1,5 +1,7 @@
 ## [DoorPi]
 
+Sektion für generelle Einstellungen von DoorPi
+
 <table>
  <tr><td>Schlüssel</td><td width="100%"><b>is_alive_led</b></td></tr>
  <tr><td>Wert</td><td><i>OutputPin<i></td></tr>
@@ -32,6 +34,9 @@
 </table>
 
 ## [SIP-Phone]
+
+Einstellungen für den SIP-Client und Anrufe
+
 <table>
  <tr><td>Schlüssel</td><td width="100%"><b>sipphonetyp</b></td></tr>
  <tr><td>Wert</td><td>linphone, dummy, (pjsua)</td></tr>
@@ -179,6 +184,8 @@ V4L2: /dev/video0
 
 ## [SMTP]
 
+Konfiguration des Mailversands
+
 <table>
  <tr><td>Schlüssel</td><td width="100%"><b>server</b></td></tr>
  <tr><td>Wert</td><td><i>SMTP Hostname/IP</i></td></tr>
@@ -222,8 +229,25 @@ V4L2: /dev/video0
  <tr><td></td><td></td></tr>
 </table>
 
+## [keyboards]
 
+Definition von keyboards ("Eingabegeräten")
 
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><i>Alias</i></td></tr>
+ <tr><td>Wert</td><td><i>gpio, piface, filesystem, rdm6300</i></td></tr>
+ <tr><td>Vorgabe</td><td>-</td></tr>
+ <tr><td></td><td>Definiert ein Keyboard vom Typ <i>Wert</i> mit dem Namen <i>Alias</i>. Beispiel:<br>
+ <pre>onboardpins = gpio</pre>
+ Derzeit stehen folgende Keyboards zur Verfügung:
+ <ul>
+ <li><tt>gpio</tt>: GPIO Ein-/Ausgänge auf dem Raspberry Pi
+ <li><tt>piface</tt>: Ein-/Ausgänge des <a href="http://www.piface.org.uk/products/piface_digital/">PiFace Digital Moduls</a>
+ <li><tt>filesystem</tt>: Steuerung von virtuellen Ein-/Ausgängen über Dateien
+ <li><tt>rdm6300</tt>: RFID Modul RDM6300 als Eingang
+ </ul>
+</td></tr>
+</table>
 
 
 <table>
