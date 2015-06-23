@@ -1,4 +1,4 @@
-### [DoorPi]
+## [DoorPi]
 
 <table>
  <tr><td>Schlüssel</td><td width="100%"><b>is_alive_led</b></td></tr>
@@ -31,7 +31,7 @@
  <tr><td></td><td>WAV-Datei die beim Anklingeln abgespielt wird. Falls die Datei nicht existiert aber angegeben ist, wird ein "tuten" generiert und als Datei abgespeichert.</td></tr>
 </table>
 
-### [SIP-Phone]
+## [SIP-Phone]
 <table>
  <tr><td>Schlüssel</td><td width="100%"><b>sipphonetyp</b></td></tr>
  <tr><td>Wert</td><td>linphone, dummy, (pjsua)</td></tr>
@@ -40,7 +40,7 @@
 </table>
 
 Die folgenden Parameter beziehen sich auf den sipphonetyp <i>linphone</i>:
-#### SIP-Einstellungen
+### SIP-Einstellungen
 <table>
  <tr><td>Schlüssel</td><td width="100%"><b>server</b></td></tr>
  <tr><td>Wert</td><td><i>Adresse des SIP-Servers</i></td></tr>
@@ -90,8 +90,8 @@ Die folgenden Parameter beziehen sich auf den sipphonetyp <i>linphone</i>:
  <tr><td></td><td>siehe [hier](http://pythonhosted.org/linphone/api_reference.html#linphone-firewallpolicy)</td></tr>
 </table>
 
-#### Gerätekonfiguration
-##### Audio
+### Gerätekonfiguration
+#### Audio
 <table>
  <tr><td>Schlüssel</td><td width="100%"><b>capture_device</b></td></tr>
  <tr><td>Wert</td><td>ALSA: <i>Gerätename</i></td></tr>
@@ -125,7 +125,7 @@ Möchte man in diesem Fall das USB-Gerät verwenden, lautet die Konfigurationsze
  <tr><td></td><td>Aktiviert Echounterdrückung</td></tr>
 </table>
 
-##### Video
+#### Video
 <table>
  <tr><td>Schlüssel</td><td width="100%"><b>video_display_enabled</b></td></tr>
  <tr><td>Wert</td><td><i>boolean (True/False)</i></td></tr>
@@ -157,7 +157,7 @@ V4L2: /dev/video0
  <tr><td></td><td>Kommaseparierte Liste von Video Codecs</td></tr>
 </table>
 
-#### Anrufeinstellungen
+### Anrufeinstellungen
 <table>
  <tr><td>Schlüssel</td><td width="100%"><b>call_timeout</b></td></tr>
  <tr><td>Wert</td><td><i>Zeit in Sekunden</i></td></tr>
@@ -176,6 +176,54 @@ V4L2: /dev/video0
  <tr><td>Vorgabe</td><td>2</td></tr>
  <tr><td></td><td>Anzahl der gleichzeitig möglichen Anrufe</td></tr>
 </table>
+
+## [SMTP]
+
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>server</b></td></tr>
+ <tr><td>Wert</td><td><i>SMTP Hostname/IP</i></td></tr>
+ <tr><td>Vorgabe</td><td>-</td></tr>
+ <tr><td></td><td></td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>port</b></td></tr>
+ <tr><td>Wert</td><td><i>SMTP Port</i></td></tr>
+ <tr><td>Vorgabe</td><td>-</td></tr>
+ <tr><td></td><td></td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>need_login</b></td></tr>
+ <tr><td>Wert</td><td><i>boolean (True/False)</i></td></tr>
+ <tr><td>Vorgabe</td><td>False</td></tr>
+ <tr><td></td><td>Aktiviert SMTP Authentifizierung</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>username</b></td></tr>
+ <tr><td>Wert</td><td><i>SMTP Benutzername</i></td></tr>
+ <tr><td>Vorgabe</td><td>-</td></tr>
+ <tr><td></td><td></td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>password</b></td></tr>
+ <tr><td>Wert</td><td><i>SMTP Password</i></td></tr>
+ <tr><td>Vorgabe</td><td>-</td></tr>
+ <tr><td></td><td></td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>use_tls</b></td></tr>
+ <tr><td>Wert</td><td><i>boolean (True/False)</i></td></tr>
+ <tr><td>Vorgabe</td><td>False</td></tr>
+ <tr><td></td><td>Aktiviert STARTTLS Verschlüsselung</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>from</b></td></tr>
+ <tr><td>Wert</td><td><i>Absender</i></td></tr>
+ <tr><td>Vorgabe</td><td>-</td></tr>
+ <tr><td></td><td></td></tr>
+</table>
+
+
+
 
 
 <table>
