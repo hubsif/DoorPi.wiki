@@ -249,7 +249,7 @@ Definition von keyboards ("Eingabegeräten")
 </td></tr>
 </table>
 
-### [<i>Keyboardalias</i>_keyboard]
+## [<i>Keyboardalias</i>_keyboard]
 Sektion zur Konfiguration eines vorher unter dem Namen <i>Keyboardalias</i> in <tt>[keyboards]</tt> definierten Keyboards. Die jeweiligen Konfigurationsparameter hängen vom Typ des Keyboards ab.
 
 #### gpio u. piface
@@ -305,6 +305,29 @@ Sektion zur Konfiguration eines vorher unter dem Namen <i>Keyboardalias</i> in <
  <tr><td>Vorgabe</td><td>5</td></tr>
  <tr><td></td><td></td></tr>
 </table>
+
+## [<i>Keyboardalias</i>_InputPins]
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b><i>PIN-Alias</i></b></td></tr>
+ <tr><td>Wert</td><td><i>Aktion</i></td></tr>
+ <tr><td>Vorgabe</td><td></td></tr>
+ <tr><td></td><td>Führt bei der Auslösung von <i>PIN-Alias<i> die gewählte <i>Aktion</i> aus.<br />
+Mögliche Aktionen:<br />
+call
+out
+out_triggered
+sleep
+os_execute
+hangup
+fire_call_value
+mailto
+log
+...
+</td></tr>
+</table>
+
+
+## [<i>Keyboardalias</i>_OutputPins]
 
 ## Events
 folgt noch
