@@ -249,6 +249,63 @@ Definition von keyboards ("Eingabegeräten")
 </td></tr>
 </table>
 
+### [<i>Keyboardalias</i>_keyboard]
+Sektion zur Konfiguration eines vorher unter dem Namen <i>Keyboardalias</i> in <tt>[keyboards]</tt> definierten Keyboards. Die jeweiligen Konfigurationsparameter hängen vom Typ des Keyboards ab.
+
+#### gpio u. piface
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>bouncetime</b></td></tr>
+ <tr><td>Wert</td><td><i>Zeit in Millisekunden</i></td></tr>
+ <tr><td>Vorgabe</td><td>2000</td></tr>
+ <tr><td></td>Entprellungszeit für Eingänge. Weitere Flankenänderungen werden für den angegebenen Zeitraum ignoriert.<td></td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>polarity</b></td></tr>
+ <tr><td>Wert</td><td><i>0 / 1</i></td></tr>
+ <tr><td>Vorgabe</td><td>0</td></tr>
+ <tr><td></td><td>0: VCC am Eingang ist HIGH level<br />1: VCC am Eingang ist LOW level</td></tr>
+</table>
+
+#### filesystem
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>reset_input</b></td></tr>
+ <tr><td>Wert</td><td><i>boolean (True/False)</i></td></tr>
+ <tr><td>Vorgabe</td><td>True</td></tr>
+ <tr><td></td><td></td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>base_path_input</b></td></tr>
+ <tr><td>Wert</td><td><i>Verzeichnispfad für virtuelle Eingänge</i></td></tr>
+ <tr><td>Vorgabe</td><td></td></tr>
+ <tr><td></td><td>In diesem Verzeichnis werden die virtuellen Eingänge mit dem unter InputPins definierten Namen als Datei angelegt und überwacht.</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>base_path_output</b></td></tr>
+ <tr><td>Wert</td><td><i>Verzeichnispfad für virtuelle Ausgänge</i></td></tr>
+ <tr><td>Vorgabe</td><td></td></tr>
+ <tr><td></td><td>In diesem Verzeichnis werden die virtuellen Ausgänge mit dem unter InputPins definierten Namen als Datei angelegt und geschrieben.</td></tr>
+</table>
+
+#### rdm6300
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>port</b></td></tr>
+ <tr><td>Wert</td><td><i>Linux-Devicename des seriellen Anschlusses</i></td></tr>
+ <tr><td>Vorgabe</td><td>/dev/ttyAMA0</td></tr>
+ <tr><td></td><td></td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>baudrate</b></td></tr>
+ <tr><td>Wert</td><td><i>Baudrate</i></td></tr>
+ <tr><td>Vorgabe</td><td>9600</td></tr>
+ <tr><td></td><td></td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>dismisstime</b></td></tr>
+ <tr><td>Wert</td><td><i>Zeit in Sekunden</i></td></tr>
+ <tr><td>Vorgabe</td><td>5</td></tr>
+ <tr><td></td><td></td></tr>
+</table>
+
 
 <table>
  <tr><td>Schlüssel</td><td width="100%"><b></b></td></tr>
