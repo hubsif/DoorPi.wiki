@@ -257,7 +257,7 @@ Sektion zur Konfiguration eines vorher unter dem Namen <i>Keyboardalias</i> in <
  <tr><td>Schlüssel</td><td width="100%"><b>bouncetime</b></td></tr>
  <tr><td>Wert</td><td><i>Zeit in Millisekunden</i></td></tr>
  <tr><td>Vorgabe</td><td>2000</td></tr>
- <tr><td></td>Entprellungszeit für Eingänge. Weitere Flankenänderungen werden für den angegebenen Zeitraum ignoriert.<td></td></tr>
+ <tr><td></td><td>Entprellungszeit für Eingänge. Weitere Flankenänderungen werden für den angegebenen Zeitraum ignoriert.</td></tr>
 </table>
 <table>
  <tr><td>Schlüssel</td><td width="100%"><b>polarity</b></td></tr>
@@ -306,10 +306,5 @@ Sektion zur Konfiguration eines vorher unter dem Namen <i>Keyboardalias</i> in <
  <tr><td></td><td></td></tr>
 </table>
 
-
-<table>
- <tr><td>Schlüssel</td><td width="100%"><b></b></td></tr>
- <tr><td>Wert</td><td><i></i></td></tr>
- <tr><td>Vorgabe</td><td></td></tr>
- <tr><td></td><td></td></tr>
-</table>
+## Events
+folgt noch
