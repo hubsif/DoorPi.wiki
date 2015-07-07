@@ -182,53 +182,6 @@ V4L2: /dev/video0
  <tr><td></td><td>Anzahl der gleichzeitig möglichen Anrufe</td></tr>
 </table>
 
-## [SMTP]
-
-Konfiguration des Mailversands
-
-<table>
- <tr><td>Schlüssel</td><td width="100%"><b>server</b></td></tr>
- <tr><td>Wert</td><td><i>SMTP Hostname/IP</i></td></tr>
- <tr><td>Vorgabe</td><td>-</td></tr>
- <tr><td></td><td></td></tr>
-</table>
-<table>
- <tr><td>Schlüssel</td><td width="100%"><b>port</b></td></tr>
- <tr><td>Wert</td><td><i>SMTP Port</i></td></tr>
- <tr><td>Vorgabe</td><td>-</td></tr>
- <tr><td></td><td></td></tr>
-</table>
-<table>
- <tr><td>Schlüssel</td><td width="100%"><b>need_login</b></td></tr>
- <tr><td>Wert</td><td><i>boolean (True/False)</i></td></tr>
- <tr><td>Vorgabe</td><td>False</td></tr>
- <tr><td></td><td>Aktiviert SMTP Authentifizierung</td></tr>
-</table>
-<table>
- <tr><td>Schlüssel</td><td width="100%"><b>username</b></td></tr>
- <tr><td>Wert</td><td><i>SMTP Benutzername</i></td></tr>
- <tr><td>Vorgabe</td><td>-</td></tr>
- <tr><td></td><td></td></tr>
-</table>
-<table>
- <tr><td>Schlüssel</td><td width="100%"><b>password</b></td></tr>
- <tr><td>Wert</td><td><i>SMTP Password</i></td></tr>
- <tr><td>Vorgabe</td><td>-</td></tr>
- <tr><td></td><td></td></tr>
-</table>
-<table>
- <tr><td>Schlüssel</td><td width="100%"><b>use_tls</b></td></tr>
- <tr><td>Wert</td><td><i>boolean (True/False)</i></td></tr>
- <tr><td>Vorgabe</td><td>False</td></tr>
- <tr><td></td><td>Aktiviert STARTTLS Verschlüsselung</td></tr>
-</table>
-<table>
- <tr><td>Schlüssel</td><td width="100%"><b>from</b></td></tr>
- <tr><td>Wert</td><td><i>Absender</i></td></tr>
- <tr><td>Vorgabe</td><td>-</td></tr>
- <tr><td></td><td></td></tr>
-</table>
-
 ## [keyboards]
 
 Definition von keyboards ("Eingabegeräten")
@@ -333,31 +286,105 @@ Für mögliche Aktionen s.u.</td></tr>
 Für mögliche Aktionen s.u.</td></tr>
 </table>
 
+## [SMTP]
+
+Konfiguration des Mailversands
+
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>server</b></td></tr>
+ <tr><td>Wert</td><td><i>SMTP Hostname/IP</i></td></tr>
+ <tr><td>Vorgabe</td><td>-</td></tr>
+ <tr><td></td><td></td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>port</b></td></tr>
+ <tr><td>Wert</td><td><i>SMTP Port</i></td></tr>
+ <tr><td>Vorgabe</td><td>-</td></tr>
+ <tr><td></td><td></td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>need_login</b></td></tr>
+ <tr><td>Wert</td><td><i>boolean (True/False)</i></td></tr>
+ <tr><td>Vorgabe</td><td>False</td></tr>
+ <tr><td></td><td>Aktiviert SMTP Authentifizierung</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>username</b></td></tr>
+ <tr><td>Wert</td><td><i>SMTP Benutzername</i></td></tr>
+ <tr><td>Vorgabe</td><td>-</td></tr>
+ <tr><td></td><td></td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>password</b></td></tr>
+ <tr><td>Wert</td><td><i>SMTP Password</i></td></tr>
+ <tr><td>Vorgabe</td><td>-</td></tr>
+ <tr><td></td><td></td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>use_tls</b></td></tr>
+ <tr><td>Wert</td><td><i>boolean (True/False)</i></td></tr>
+ <tr><td>Vorgabe</td><td>False</td></tr>
+ <tr><td></td><td>Aktiviert STARTTLS Verschlüsselung</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>from</b></td></tr>
+ <tr><td>Wert</td><td><i>Absender</i></td></tr>
+ <tr><td>Vorgabe</td><td>-</td></tr>
+ <tr><td></td><td></td></tr>
+</table>
+
 ## Aktionen
 Der Aufruf von Aktionen erfolgt nach dem Schema
 
     <Aktion>:<Parameter>
 
-wobei mehrere Parameter durch Komma getrennt werden.
+wobei mehrere Parameter durch Komma getrennt werden. Die in [ ] angegeben Parameter sind optional.
 
 <table>
  <tr><td>Aktion</td><td width="100%"><b>call</b></td></tr>
  <tr><td>Parameter</td><td><i>SIP-Adresse</i></td></tr>
- <tr><td></td><td>Ruft die angegebene <i>SIP-Adresse</i> an</td></tr>
+ <tr><td></td><td>Ruft die angegebene <i>SIP-Adresse</i> an. Beispiel:
+<pre>call:**613</pre></td></tr>
 </table>
-
-
-call
-out
-out_triggered
-sleep
-os_execute
-hangup
-fire_call_value
-mailto
-log
-...
-
+<table>
+ <tr><td>Aktion</td><td width="100%"><b>out</b></td></tr>
+ <tr><td>Parameter</td><td><i>Output-Pin-Alias,Wert[,Endwert,Zeit in Sekunden[,Interrupt-Pin]]</i></td></tr>
+ <tr><td></td><td>Setzt den <i>Output-Pin-Alias</i> auf <i>Wert</i> und optional nach Ablauf der <i>Zeit</i> auf <i>Endwert</i>. Beim Auslösen von <i>Interrupt-Pin</i> wird die Zeit abgebrochen.<br />
+Folgendes Beispiel setzt den Output-Pin "Tueroffner" für 3 Sekunden auf 1, anschließend auf 0:
+<pre>out:Tueroeffner,1,0,3</pre></td></tr>
+</table>
+<table>
+ <tr><td>Aktion</td><td width="100%"><b>os_execute</b></td></tr>
+ <tr><td>Parameter</td><td><i>Befehl</i></td></tr>
+ <tr><td></td><td>Führt das Systemkommando <i>Befehl</i> aus.<br />
+Beispiel
+<pre>os_execute:/usr/local/bin/myscript.sh</pre></td></tr>
+</table>
+<table>
+ <tr><td>Aktion</td><td width="100%"><b>mailto</b></td></tr>
+ <tr><td>Parameter</td><td><i>Empfänger,Betreff,Nachricht</i></td></tr>
+ <tr><td></td><td>Sendet eine E-Mail an <i>Empfänger</i>.</td></tr>
+</table>
+<table>
+ <tr><td>Aktion</td><td width="100%"><b>sleep</b></td></tr>
+ <tr><td>Parameter</td><td><i>Zeit in Sekunden</i></td></tr>
+ <tr><td></td><td>Pausiert für <i>Zeit in Sekunden</i>.</td></tr>
+</table>
+<table>
+ <tr><td>Aktion</td><td width="100%"><b>hangup</b></td></tr>
+ <tr><td>Parameter</td><td><i>Zeit in Sekunden</i></td></tr>
+ <tr><td></td><td>Legt einen Anruf nach Ablauf von <i>Zeit in Sekunden</i> auf.</td></tr>
+</table>
+<table>
+ <tr><td>Aktion</td><td width="100%"><b>file_call_value</b></td></tr>
+ <tr><td>Parameter</td><td><i>Dateiname</i></td></tr>
+ <tr><td></td><td>Initiiert einen Anruf an die in <i>Dateiname</i> hinterlegte SIP-Nummer.</td></tr>
+</table>
+<table>
+ <tr><td>Aktion</td><td width="100%"><b>log</b></td></tr>
+ <tr><td>Parameter</td><td><i>Nachricht</i></td></tr>
+ <tr><td></td><td>Schreibt <i>Nachricht</i> ins Logfile.</td></tr>
+</table>
 
 ## Events
 folgt noch
