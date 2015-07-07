@@ -308,11 +308,45 @@ Sektion zur Konfiguration eines vorher unter dem Namen <i>Keyboardalias</i> in <
 
 ## [<i>Keyboardalias</i>_InputPins]
 <table>
- <tr><td>Schlüssel</td><td width="100%"><b><i>PIN-Alias</i></b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b><i>Pin</i></b></td></tr>
  <tr><td>Wert</td><td><i>Aktion</i></td></tr>
  <tr><td>Vorgabe</td><td></td></tr>
- <tr><td></td><td>Führt bei der Auslösung von <i>PIN-Alias<i> die gewählte <i>Aktion</i> aus.<br />
-Mögliche Aktionen:<br />
+ <tr><td></td><td>Führt bei der Auslösung von <i>Pin<i> die gewählte <i>Aktion</i> aus.<br />
+Für mögliche Aktionen s.u.</td></tr>
+</table>
+
+## [<i>Keyboardalias</i>_OutputPins]
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b><i>Pin</i></b></td></tr>
+ <tr><td>Wert</td><td><i>Alias</i></td></tr>
+ <tr><td>Vorgabe</td><td></td></tr>
+ <tr><td></td><td>Definiert <i>Pin<i> als Ausgang mit dem Namen <i>Alias</i>.
+</td></tr>
+</table>
+
+## [DTMF]
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b><i>Tastenfolge</i></b></td></tr>
+ <tr><td>Wert</td><td><i>Aktion</i></td></tr>
+ <tr><td>Vorgabe</td><td></td></tr>
+ <tr><td></td><td>Führt die angegebene <i>Aktion<i> bei Erkennung der <i>Tastenfolge</i> während eines Gesprächs aus.<br />
+Für mögliche Aktionen s.u.</td></tr>
+</table>
+
+## Aktionen
+Der Aufruf von Aktionen erfolgt nach dem Schema
+
+    <Aktion>:<Parameter>
+
+wobei mehrere Parameter durch Komma getrennt werden.
+
+<table>
+ <tr><td>Aktion</td><td width="100%"><b>call</b></td></tr>
+ <tr><td>Parameter</td><td><i>SIP-Adresse</i></td></tr>
+ <tr><td></td><td>Ruft die angegebene <i>SIP-Adresse</i> an</td></tr>
+</table>
+
+
 call
 out
 out_triggered
@@ -323,11 +357,7 @@ fire_call_value
 mailto
 log
 ...
-</td></tr>
-</table>
 
-
-## [<i>Keyboardalias</i>_OutputPins]
 
 ## Events
 folgt noch
