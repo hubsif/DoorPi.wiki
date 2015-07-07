@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ## Konfigurationsdatei
 
 In der Konfigurationsdatei wird neben der Grundkonfiguration festgelegt, mit welchen Aktionen DoorPi auf Ereignisse reagieren soll.
@@ -53,7 +51,6 @@ Um die Grundkonfiguration des jeweiligen Keyboards vorzunehmen, beginnt man eine
     bouncetime = 200
 
 Mit dieser Einstellung legt man eine Entprellungszeit von 200ms für das GPIO-Keyboard _onboardpins_ fest.
-TODO: DETAILS IN DER DOKU
 
 #### Ausgänge
 Die Definition der Ausgänge, die man verwenden möchte, nimmt man in der Sektion `<keyboardname>_OutputPins` vor. Dabei gibt man als Schlüssel einen Ausgang des Keyboards und als Wert einen beliebigen Namen an:
@@ -80,7 +77,7 @@ Hiermit ist es zum Beispiel möglich, den Türöffner für drei Sekunden beim Dr
 
 
 ## erweiterte Konfiguration
-DoorPi bietet eine Reihe weiterer Konfigurationsmöglichkeiten, wie z.B. die Aufnahme von Anrufen, den Versand von E-Mails oder die Möglichkeit, die Türstelle anzurufen. TODO: ALLE KONFIGURATIONSDIREKTIVEN HIER
+DoorPi bietet eine Reihe weiterer Konfigurationsmöglichkeiten, wie z.B. die Aufnahme von Anrufen, den Versand von E-Mails oder die Möglichkeit, die Türstelle anzurufen. Eine detaillierte Auflistung der Konfigurationsmöglichkeiten ist in [[doorpi.cfg]] zu finden.
 
 ## Events
 Es gibt innerhalb von DoorPi sogenannte Events, die beim Eintreten verschiedener Ereignisse ausgelöst werden und auf die mit Aktionen reagiert werden kann. Um ein Event zu nutzen und Aktionen zu hinterlegen, gibt man eine Sektion beginnend mit 'EVENT_' gefolgt vom Namen des Events an. Die dann folgenden Schlüssel dienen der Sortierung bei der Ausführung und die Werte enthalten die Aktionen, die seriell abgearbeitet werden. Beispiel:
@@ -91,4 +88,4 @@ Es gibt innerhalb von DoorPi sogenannte Events, die beim Eintreten verschiedener
 
 Hier werden beim Event `OnSipPhoneMakeCall` zwei Aktionen ausgelöst: Zuerst wird eine E-Mail an johndoe@example.com gesendet, anschließend wird der als 'Eingangsbeleuchtung' definierte OutputPin auf high gesetzt.
 
-Mit Hilfe von Events kann man also sehr flexibel auf zahlreiche Ereignisse reagieren. Auch zeitgesteuerte Aktionen sind damit möglich. TODO: EINE LISTE HIER
+Mit Hilfe von Events kann man also sehr flexibel auf zahlreiche Ereignisse reagieren. Auch zeitgesteuerte Aktionen sind damit möglich. Eine Liste möglicher Events ist hier: [[doorpi.cfg]].
