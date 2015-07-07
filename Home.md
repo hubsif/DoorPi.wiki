@@ -5,6 +5,7 @@ Folgende Informationen sind im Moment zu finden:
 
 * [[Installation]]
 * [[Konfiguration]]
+* [[doorpi.cfg]]
 * [[FAQ]]
 
 ***
