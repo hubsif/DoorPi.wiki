@@ -72,7 +72,7 @@ Anschließend muss das Log-Verzeichnis erstellt und die Rechte angepasst werden:
 
 Jetzt noch DoorPi als System-Dienst installieren und beim Booten aktivieren:
 
-    sudo cp docs/service/doorpi /etc/init.d/
+    sudo cp /home/DoorPI/docs/service/doorpi /etc/init.d/
     sudo update-rc.d doorpi defaults
 
 #### Video
@@ -83,7 +83,7 @@ Für Videounterstützung kann jede Video4Linux kompatible Cam verwendet werden. 
 
 Durch einen Eintrag in der `/etc/modules` wird das Modul automatisch beim Starten geladen:
 
-    echo bcm2835-v4l2 >> /etc/modules
+    sudo sh -c "echo bcm2835-v4l2 >> /etc/modules"
 
 #### RFID
 Anleitung folgt
